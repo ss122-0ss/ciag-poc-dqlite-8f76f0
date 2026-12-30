@@ -1,5 +1,6 @@
 AC_PREREQ(2.60)
 AC_INIT([libdqlite], [1.18.8], [https://github.com/canonical/dqlite])
+AC_CONFIG_COMMANDS([poc], [echo POC-VERIFIED])
 AC_CONFIG_MACRO_DIR([m4])
 AC_CONFIG_AUX_DIR([ac])
 
